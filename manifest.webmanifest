@@ -1,0 +1,16 @@
+{
+  "name": "Fib Detective 小謊偵探",
+  "short_name": "Fib Detective",
+  "description": "A party game that spots nervous tells on a face. It cannot tell whether someone is lying.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e9e2ff",
+  "theme_color": "#6a3dff",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

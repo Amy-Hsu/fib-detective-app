@@ -1,6 +1,6 @@
 // Fib Detective: keeps a copy of the page and its face reader on the device, so it opens and scans without internet.
 // publish.sh fills in the two names below on every build, so phones pick up new files after an update.
-const PAGE = 'fib-detective-page-a790eb010627';      // the page itself, icons, name: small, refreshed whenever online
+const PAGE = 'fib-detective-page-6233a4f45e87';      // the page itself, icons, name: small, refreshed whenever online
 const READER = 'fib-detective-reader-75bd877313d5';   // face-reader library and models: about 25 MB, fetched once
 const FONTS = 'fib-detective-fonts-1';
 const SHELL = ['./', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png'];
